@@ -77,9 +77,9 @@
     "nanoid": "^5.1.16",
     "prettier": "^2.7.1",
     "resize-detector": "^0.3.0",
-    "rimraf": "^6.1.0",
+    "rimraf": "^6.1.4",
     "semver": "^7.7.3",
-    "sucrase": "^3.35.0",
+    "sucrase": "^3.35.1",
     "vanilla-lazyload": "^17.8.3",
     "vue-i18n": "^8.18.2",
     "vue-scrollactive": "^0.9.3"
