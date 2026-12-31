@@ -78,7 +78,7 @@
     "prettier": "^2.7.1",
     "resize-detector": "^0.3.0",
     "rimraf": "^6.1.0",
-    "semver": "^7.7.3",
+    "semver": "^7.8.6",
     "sucrase": "^3.35.0",
     "vanilla-lazyload": "^17.8.3",
     "vue-i18n": "^8.18.2",
